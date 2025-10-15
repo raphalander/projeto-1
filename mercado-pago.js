@@ -1,3 +1,4 @@
 const m = ' mercado pago'
 cont d = 'devedor'
-console.log(m)
+const p = 'pago'
+console.log(m,p)
